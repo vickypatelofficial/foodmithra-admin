@@ -1,0 +1,25 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+# /vendor  — included in git because Hostinger shared hosting cannot run composer install
+composer.lock
+.env
+.DS_Store
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+error_log
+nul
+.idea/
+.rnd
+.vscode/
+# Docker-related
+docker-compose.yml
+Dockerfile
+docker/
+/docker-local

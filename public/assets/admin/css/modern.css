@@ -1,0 +1,219 @@
+/* ============================================================
+   Food Mithra – Dashboard Modern CSS
+   Brand: #FC6A57
+   ============================================================ */
+
+/* ── GLOBAL FONT ── */
+body, html, * {
+    font-family: 'Roboto', sans-serif !important;
+}
+
+/* ── 8 VERTICAL SQUARE CARDS ── */
+.dash-v-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    justify-content: center;
+    text-align: center;
+    /* background: #fff; */
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 20px 20px rgba(5,5,5,0.1);
+    padding: 22px 12px 18px;
+    width: 90%;
+    aspect-ratio: 1 / 1;
+    max-height: 140px;
+    text-decoration: none !important;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+}
+.dash-v-card:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    transform: translateY(-3px);
+    text-decoration: none !important;
+}
+
+/* Gradient icon box */
+.dash-v-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.dash-v-icon i {
+    font-size: 24px;
+    color: #fff !important;
+}
+
+/* Count in middle */
+.dash-v-count {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #1a2035;
+    line-height: 1;
+    margin: 0 0 5px 0;
+}
+
+/* Label at bottom */
+.dash-v-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #8a97a8;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    line-height: 1.3;
+}
+
+/* Gradient color variants */
+.dash-v-green .dash-v-icon  { background: linear-gradient(135deg, #059669, #34d399); }
+.dash-v-orange .dash-v-icon { background: linear-gradient(135deg, #FC6A57, #fb923c); }
+.dash-v-purple .dash-v-icon { background: linear-gradient(135deg, #7c3aed, #a78bfa); }
+.dash-v-pink .dash-v-icon   { background: linear-gradient(135deg, #db2777, #f472b6); }
+.dash-v-blue .dash-v-icon   { background: linear-gradient(135deg, #0284c7, #38bdf8); }
+.dash-v-teal .dash-v-icon   { background: linear-gradient(135deg, #0d9488, #5eead4); }
+
+/* ── CARDS (all other cards on page) ── */
+.card {
+    border: 1px solid #edf0f7 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06) !important;
+}
+.card-header {
+    border-bottom: 1px solid #edf0f7 !important;
+    background: transparent !important;
+    padding: 1rem 1.25rem !important;
+}
+.card-header-title {
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    color: #1a2035 !important;
+}
+
+/* ── ZONE BADGE ── */
+.badge-soft--info {
+    background: rgba(252,106,87,0.10) !important;
+    color: #FC6A57 !important;
+    font-weight: 600 !important;
+    border-radius: 20px !important;
+    padding: 4px 10px !important;
+}
+
+/* ── USER STATS GRID (3 columns) ── */
+.user-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+@media (max-width: 575px) {
+    .user-stat-grid { grid-template-columns: 1fr; }
+}
+
+/* ── SECTION LIST GRID ── */
+.pop-restaurant-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+@media (max-width: 575px) {
+    .pop-restaurant-grid { grid-template-columns: 1fr; }
+}
+.pop-rest-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid #edf0f7;
+    border-radius: 12px;
+    padding: 10px 12px;
+    text-decoration: none !important;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.pop-rest-card:hover {
+    box-shadow: 0 4px 14px rgba(0,0,0,0.09);
+    transform: translateY(-1px);
+    text-decoration: none !important;
+}
+.pop-rest-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: var(--c-bg);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.pop-rest-logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.pop-rest-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+.pop-rest-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1a2035;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pop-rest-count {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ── GRID CARDS ── */
+.grid-card {
+    border-radius: 12px !important;
+    border: 1px solid #edf0f7 !important;
+    background: #f8f9fc !important;
+    transition: box-shadow 0.2s, transform 0.2s !important;
+}
+.grid-card:hover {
+    box-shadow: 0 4px 14px rgba(0,0,0,0.09) !important;
+    transform: translateY(-2px);
+}
+
+/* ── PAGE HEADER ── */
+.page--header-title h1 {
+    font-size: 1.45rem !important;
+    font-weight: 800 !important;
+    color: #1a2035 !important;
+}
+.page--header-title p {
+    color: #677788 !important;
+    font-size: 13.5px !important;
+}
+
+/* ── SOLD BADGE ── */
+.sold--count-badge {
+    background: rgba(252,106,87,0.85) !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    padding: 3px 7px !important;
+}
+
+/* ── SELECT ── */
+.custom-select.order-stats-update,
+.custom-select.user-overview-stats-update {
+    border-radius: 8px !important;
+    border: 1px solid #e0e6f0 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    background-color: #f8f9fc !important;
+}
